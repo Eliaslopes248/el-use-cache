@@ -1,0 +1,19 @@
+{
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "name": "el-use-cache",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build" : "tsc -p tsconfig.json",
+    "code" : "node dist index.js",
+    "clean": "rm -rf ./dist/*"
+  },
+  "keywords": [],
+  "author": "Elias Lopes <ealopes@aggies.ncat.edu>",
+  "license": "MIT",
+  "type": "ES6"
+}
